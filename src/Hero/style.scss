@@ -1,0 +1,40 @@
+@use "../scss/utils/variables" as *;
+@use "../scss/shared/mixins" as *;
+
+.hero {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	width: 100%;
+
+	&__nav {
+		padding-top: 4.8rem;
+		max-width: 79.1rem;
+		@include flex(center, space-between, 10.1rem);
+	}
+	&__container {
+		margin-top: 9.7rem;
+		width: 100%;
+		text-align: center;
+
+		h1 {
+			font-size: 10rem;
+			text-transform: lowercase;
+		}
+	}
+
+	&__img-container {
+		margin-top: 2.6rem;
+
+		img {
+			width: 100%;
+			height: max(76.2rem, 70vh);
+			object-fit: cover;
+		}
+	}
+	&__description {
+		margin-block: 2.2rem 4rem;
+		font-family: $geist-mono;
+		width: 99rem;
+	}
+}
